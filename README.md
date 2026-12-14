@@ -13,3 +13,8 @@ Run `login.sh` to log into GitHub.
 
 Run `migrate-all.sh`.
 
+The scripts will fail on first error.
+Fix any encountered errors with a repo manually.
+Sometimes, `gh` may fail randomly. In this case, remove the local repo and re-run.
+Then, re-run `migrate-all`.sh to continue onto the next repo.
+
